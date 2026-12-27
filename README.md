@@ -89,3 +89,5 @@ open VyrbeiOS.xcodeproj
 ## 技术栈
 
 Swift 5.9 · SwiftUI · AVFoundation · async/await · iOS 17+
+
+<!-- build trigger -->

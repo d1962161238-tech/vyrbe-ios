@@ -1,1 +1,1 @@
-trigger 3 2026-12-27
+parallel macos14 A

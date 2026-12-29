@@ -1,4 +1,5 @@
 import Foundation
+import Combine
 
 /// 音源注册表：集中管理启用的音源
 @MainActor
